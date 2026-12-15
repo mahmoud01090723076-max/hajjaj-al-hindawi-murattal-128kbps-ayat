@@ -266,15 +266,15 @@
    "ayah": 36,
    "file": "040_036.mp3",
    "start": 653.715,
-   "end": 661.58,
-   "duration": 7.865
+   "end": 663.6,
+   "duration": 9.9
   },
   {
    "ayah": 37,
    "file": "040_037.mp3",
-   "start": 661.58,
+   "start": 663.6,
    "end": 690.49,
-   "duration": 28.91
+   "duration": 26.906
   },
   {
    "ayah": 38,
@@ -613,7 +613,7 @@
    "duration": 19.195
   }
  ],
- "total_duration": 1519.263,
+ "total_duration": 1519.294,
  "source_duration": 1519.26,
  "gap_audit": {
   "filled": [
